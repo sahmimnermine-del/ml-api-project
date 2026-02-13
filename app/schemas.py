@@ -1,10 +1,18 @@
-from pydantic import BaseModel  # 1
+from pydantic import BaseModel
 
-class InputData(BaseModel):      # 2
-    age: int                     # 3
-    cholesterol: float           # 4
-    blood_pressure: float        # 5
+class InputData(BaseModel):
+    Age: int
+    Sex: str
+    ChestPainType: str
+    RestingBP: float
+    Cholesterol: float
+    FastingBS: int
+    RestingECG: str
+    MaxHR: float
+    ExerciseAngina: str
+    Oldpeak: float
+    ST_Slope: str
 
-class PredictionResponse(BaseModel):  # 6
-    risk: str                         # 7
-    probability: float                # 8
+class PredictionResponse(BaseModel):
+    risk: str
+    probability: float
